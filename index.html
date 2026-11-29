@@ -142,6 +142,7 @@
   }
   .bubble.empty{color:#bda9a0}
   .desk-edit{display:flex; flex-direction:column; gap:7px; margin-top:2px}
+  .edit-label{font-size:10.5px; color:#b6a49b; margin:0 2px -2px}
   .row{display:flex; gap:7px}
   select,input[type=text],textarea{
     width:100%; border:1px solid var(--line); background:#fff; border-radius:12px;
@@ -541,6 +542,7 @@ function renderDesks() {
         </div>
         <div class="bubble ${msg ? "" : "empty"}">${msg ? esc(msg) : "아직 한 줄 메모가 없어요"}</div>
         <div class="desk-edit">
+          <div class="edit-label">✏️ 상태 · 한 줄 메모 바꾸기</div>
           <div class="row">
             <select class="m-status">
               <option value="idle"    ${status === "idle" ? "selected" : ""}>대기</option>
